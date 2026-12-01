@@ -776,12 +776,33 @@
       desc: '평범한 일상 속에서도 귀 기울이면 상상하지 못했던 세계를 만날 수 있다는 내용을 담은 모션그래픽', team: '개인 프로젝트',
       tags: ['기획', '디자인', '모션'],
       roles: ['기획', '디자인', '모션', '기획부터 모션까지 전 과정 단독 수행'],
+      tools: ['Illustrator', 'After Effects'],
       story: [
+        { en: 'Planning', ko: '기획 의도',
+          lead: '평범한 전화기 하나가 작은 바다로 이어지는 과정을 통해, 익숙한 일상에서도 새로운 것을 발견할 수 있다는 메시지를 전하고자 했습니다.',
+          blocks: [
+            { type: 'text', paras: [
+              '우리는 매일 익숙한 사물들에 둘러싸여 살아갑니다. 하지만 때로는 사소한 호기심 하나가 평범한 일상을 전혀 다른 세계로 바꾸기도 합니다.',
+              '이 작품은 오래된 전화기에서 흘러나오는 바다를 통해 일상 속에 숨겨진 상상의 세계를 표현합니다. 조용한 방에 울려 퍼지는 전화벨 소리는 새로운 세계로부터 도착한 신호가 되고, 수화기 너머로 흘러나온 파도는 현실과 상상의 경계를 허뭅니다.'] }
+          ] },
         { en: 'Key Visual', ko: '키 비주얼',
-          lead: '수화기를 든 순간, 평범한 방 안으로 바다가 밀려듭니다. 일상의 소리에 귀 기울이면 그 너머의 세계가 열린다는 이야기를 구겨진 종이 질감의 2D 모션으로 표현하고 있습니다.',
+          lead: '조용한 방에 전화벨이 울리고, 수화기 너머로 흘러나온 파도와 물고기가 방 안을 채우는 장면입니다.',
           blocks: [
             { type: 'gallery', cols: 1, items: [
               { src: 'images/bluesignal/keyvisual.webp', tag: '제작 중', cap: '울리는 빨간 전화기 주위로 물고기와 파도가 밀려드는 장면' }] }
+          ] },
+        { en: 'Design', ko: '일러스트 작업',
+          lead: '파도, 물고기, 배, 조개, 전화기, 방 배경까지 장면에 쓰일 에셋을 Illustrator로 하나씩 제작한 뒤, 종이 질감을 입혀 콜라주 느낌이 나도록 했습니다. 물고기, 전화기, 배경을 레이어로 나눠 두어 모션 단계에서 각각 따로 움직일 수 있게 했습니다.',
+          blocks: [
+            { type: 'gallery', cols: 1, items: [
+              { src: 'images/bluesignal/ai-board.jpg', tag: 'Illustrator', cap: '파도 · 물고기 · 배 · 조개 · 전화기와 방 배경을 요소별로 그리고, 레이어로 나눈 작업 화면' }] },
+            { type: 'text', title: '종이 질감 입히기 전 · 후', paras: [
+              '매끈한 벡터 에셋에 구겨진 종이 질감을 입히자, 색면 사이에 주름과 얼룩이 생기며 손으로 오려 붙인 콜라주처럼 보이게 되었습니다.'] },
+            { type: 'gallery', cols: 4, items: [
+              { src: 'images/bluesignal/wave-before.jpg', tag: '전', cap: 'Illustrator로 그린 파도 에셋' },
+              { src: 'images/bluesignal/wave-after.jpg', tag: '후', cap: '종이 질감을 입힌 파도' },
+              { src: 'images/bluesignal/phone-before.jpg', tag: '전', cap: 'Illustrator로 그린 전화기 에셋' },
+              { src: 'images/bluesignal/phone-after.jpg', tag: '후', cap: '종이 질감을 입힌 전화기' }] }
           ] }
       ],
       ts: [], tsEmpty: '현재 제작 중인 프로젝트입니다. 완성 후 제작 과정과 트러블 슈팅을 추가할 예정입니다.'
