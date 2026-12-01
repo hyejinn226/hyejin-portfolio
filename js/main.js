@@ -770,6 +770,21 @@
         { p: '편집 중 나레이션 오디오의 볼륨 편차가 생겼습니다.',
           s: '클립마다 볼륨 수치를 조절해 나레이션에서 튀는 부분이 없도록 맞췄습니다.' }
       ]
+    },
+    'blue-signal': {
+      no: '05', name: 'BLUE SIGNAL', type: '2D Motion Graphic', year: '2026',
+      desc: '평범한 일상 속에서도 귀 기울이면 상상하지 못했던 세계를 만날 수 있다는 내용을 담은 모션그래픽', team: '개인 프로젝트',
+      tags: ['기획', '디자인', '모션'],
+      roles: ['기획', '디자인', '모션', '기획부터 모션까지 전 과정 단독 수행'],
+      story: [
+        { en: 'Key Visual', ko: '키 비주얼',
+          lead: '수화기를 든 순간, 평범한 방 안으로 바다가 밀려듭니다. 일상의 소리에 귀 기울이면 그 너머의 세계가 열린다는 이야기를 구겨진 종이 질감의 2D 모션으로 표현하고 있습니다.',
+          blocks: [
+            { type: 'gallery', cols: 1, items: [
+              { src: 'images/bluesignal/keyvisual.webp', tag: '제작 중', cap: '울리는 빨간 전화기 주위로 물고기와 파도가 밀려드는 장면' }] }
+          ] }
+      ],
+      ts: [], tsEmpty: '현재 제작 중인 프로젝트입니다. 완성 후 제작 과정과 트러블 슈팅을 추가할 예정입니다.'
     }
   };
   const projs = [...document.querySelectorAll('.proj')].map(el => ({
