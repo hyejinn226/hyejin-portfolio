@@ -760,7 +760,8 @@
       tags: ['영상 편집', '촬영 보조'],
       roles: ['메인 편집', '촬영 보조'],
       tools: ['Premiere Pro', 'Insta360 카메라', 'Insta360 Studio'],
-      link: '', linkLabel: 'YouTube에서 보기',
+      // YouTube refuses to play this video inside other sites, so the page links out instead of embedding it
+      link: 'https://youtu.be/LkwTajq2eJA', linkLabel: 'YouTube에서 보기',
       tsLead: '5일이라는 짧은 기간 안에 촬영과 편집을 모두 마쳐야 했습니다.',
       ts: [
         { p: '5일 안에 촬영과 편집을 모두 마쳐야 해서 시간이 부족했습니다.',
